@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My Library</h1>
+    <form id="form">
+        <legend>Add a book to library</legend>
+        <p class="form-box">
+            <label for="title">Title:</label>
+            <input type="text" name="title" id="title">
+        </p>
+        <p class="form-box">
+            <label for="author">Author:</label>
+            <input type="text" name="author" id="author">
+        </p>
+        <p class="form-box">
+            <label for="pages">Pages:</label>
+            <input type="text" name="pages" id="pages">
+        </p>
+        <p class="form-box">
+            <label for="read">Read:</label>
+            <select name="read" id="read">
+                <option value="true">Already read</option>
+                <option value="false">Not read yet</option>
+            </select>
+        </p>
+        <p class="form-box">
+            <input type="submit" value="Add" id="submitBtn">
+        </p>
+    </form>
+    <ul id="library"></ul>
+    <script src="script.js"></script>
+</body>
+</html>

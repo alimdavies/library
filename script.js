@@ -2,14 +2,16 @@ let myLibrary = []
 const displayLibrary = document.querySelector('#library')
 const form = document.querySelector('#form')
 
-function Book(title, author, pages, id, read) {
-    this.title = title
-    this.author = author
-    this.pages = pages
-    this.id = id
-    this.read = read
-    this.toggleReadStatus = function() {
-        this.read == 1 ? this.read = 0 : this.read = 1
+class Book {
+    constructor(title, author, pages, id, read) {
+        this.title = title
+        this.author = author
+        this.pages = pages
+        this.id = id
+        this.read = read
+    }
+    toggleReadStatus() {
+        this.read = !this.read
     }
 }
 
